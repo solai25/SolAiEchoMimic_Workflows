@@ -8,7 +8,7 @@
 	5. If the model don't show in the drop down, download it first and save it in proper location and restart ComfyUI
 
 ### Download Workflow
- * Episode - 01 [Click Here ](/Ep-01.zip)
+ * Episode - 01 Workflow [Click Here ](https://github.com/solai25/SolAiEchoMimic_Workflows/raw/refs/heads/main/Ep-01.zip)
 
 
 
