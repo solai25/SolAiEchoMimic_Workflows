@@ -9,6 +9,7 @@
 
 ### Download Workflow
  * Episode - 01 Workflow [Click Here ](https://github.com/solai25/SolAiEchoMimic_Workflows/raw/refs/heads/main/Ep-01.zip)
+ * Episode - 02 Workflow [Click Here ](https://github.com/solai25/SolAiEchoMimic_Workflows/raw/refs/heads/main/Ep-02.zip)
 
 
 
